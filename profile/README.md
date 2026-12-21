@@ -1,4 +1,14 @@
-## Stonebreak Labs
+<p align="center">
+  <img src="https://raw.githubusercontent.com/stonebreak-labs/.github/main/assets/stonebreak-labs-logo.png" alt="Stonebreak Labs" width="148" />
+</p>
+
+<h2 align="center">Stonebreak Labs</h2>
+
+<p align="center">
+  <em>Handmade shouldn't take years, modern shouldn't be bloated, strict shouldn't be slow, and AI shouldn't be slop.<br/>A lab breaking the rules to see what's next.</em>
+</p>
+
+---
 
 Most software camps are right about one thing and pretty stubborn about everything else. Every niche has habits worth stealing, yet they barely talk to each other.
 
