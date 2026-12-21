@@ -50,6 +50,14 @@ Decades of heavy frameworks, runtimes, and abstraction layers existed to survive
 | **Systems Tooling** | Hardware-aware multi-GPU, telemetry, and zero-bloat static desktop utilities | `Incubating` |
 | **Native UI Framework** | Tiny, fine-grained reactive GPU UI targeting native desktops and WebAssembly | `Incubating` |
 
+### Influences & Prior Art
+
+- **Handmade & DOD** — [Handmade Network Manifesto](https://handmade.network/manifesto) · [Mike Acton — *Data-Oriented Design and C++*](https://www.youtube.com/watch?v=rX0ItVEVjHc)
+- **Modern UI & Accessibility** — [SolidJS](https://www.solidjs.com/) (fine-grained reactivity without a virtual DOM) · [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+- **Scale & Rethinking the Cloud** — [Frank McSherry — *Scalability! But at what COST?*](https://www.usenix.org/conference/hotos15/workshop-program/presentation/mcsherry) · [Unison Cloud](https://www.unison.cloud/) & [*Distributed Datasets in Unison*](https://www.unison-lang.org/articles/distributed-datasets/)
+- **Strictness & Formal Verification** — [How SQLite Is Tested](https://sqlite.org/testing.html) · [TigerBeetle's *TigerStyle*](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md) · [Lean 4](https://lean-lang.org/) (formal verification entering real languages)
+- **Collapsing Abstraction Layers** — [Bun 1.5](https://bun.sh/blog/bun-v1.5) (compiling JS ahead-of-time as an early sign of stack collapse)
+
 <br/>
 
 > I'm not pretending to have all of this figured out. I'm just done accepting the status quo during an important time of change. This lab is for channeling that change into faster, cleaner, more deliberate software that respects the hardware and the people using it, instead of just shipping more bloat faster.
