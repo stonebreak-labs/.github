@@ -32,7 +32,7 @@ People act like Electron, virtual DOMs, GC pauses, and 400 MB of idle RAM are ju
 
 Modern hardware is ridiculously fast, yet the default move in backend engineering is still to chop a single-machine problem into dozens of garbage-collected services, container layers, serialization boundaries, and distributed-systems failure modes. Most teams are paying cluster-level complexity and latency for workloads a single tight binary on one box would chew through without breaking a sweat.
 
-#### ◆ Strict shouldn't be slow
+#### ◆ Strict shouldn't be slow (or stop at memory safety)
 
 Waiting minutes for a borrow checker and 500 crates just to prove a pointer didn't dangle is missing the forest for the trees. Calling an app "safe" when it still leaks VRAM, drops frames, breaks protocols, or ships unreadable accessibility is a joke. Data-oriented layouts, sanitizers, fuzzing, and formal verification catch far deeper bugs without the compile-time bloat. Real strictness means the build refuses to pass until the *whole* stack is right, from the metal all the way to the pixels.
 
