@@ -48,7 +48,7 @@ Decades of heavy frameworks, runtimes, and abstraction layers existed to survive
 | :--- | :--- | :--- |
 | **Desktop Compositor** | Pure-Vulkan, atomic DRM/KMS Linux desktop compositing & linear-light optical craft | `Incubating` |
 | **Systems Tooling** | Hardware-aware multi-GPU, telemetry, and zero-bloat static desktop utilities | `Incubating` |
-| **Native UI Framework** | Tiny, fine-grained reactive GPU UI targeting native desktops and WebAssembly | `Incubating` |
+| **[Ignite UI](https://github.com/stonebreak-labs/ignite-ui)** | Zero-runtime pure-C11 reactive GPU UI for native desktops and WebAssembly ([live demo](https://ignite-ui.dev/)) | `v0.1.0` |
 
 ### Influences & Prior Art
 
@@ -65,5 +65,5 @@ Decades of heavy frameworks, runtimes, and abstraction layers existed to survive
 <br/>
 
 <p align="center">
-  <em>Projects are private while they're still cooking and will open up as they're ready.</em>
+  <em>Some projects are still private while they're still cooking and will open up as they're ready.</em>
 </p>
