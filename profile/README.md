@@ -53,7 +53,7 @@ Decades of heavy frameworks, runtimes, and abstraction layers existed to survive
 ### Influences & Prior Art
 
 - **Handmade & DOD** — [Handmade Network Manifesto](https://handmade.network/manifesto) · [Mike Acton — *Data-Oriented Design and C++*](https://www.youtube.com/watch?v=rX0ItVEVjHc)
-- **Modern UI & Accessibility** — [SolidJS](https://www.solidjs.com/) (fine-grained reactivity without a virtual DOM) · [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+- **Modern UI & Accessibility** — [SolidJS](https://www.solidjs.com/) (fine-grained reactivity without a virtual DOM) · [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) · [axe-core](https://github.com/dequelabs/axe-core) (proof accessibility can be automated, though it belongs in the build itself rather than a late-stage audit)
 - **Scale & Rethinking the Cloud** — [Frank McSherry — *Scalability! But at what COST?*](https://www.usenix.org/conference/hotos15/workshop-program/presentation/mcsherry) · [Unison Cloud](https://www.unison.cloud/) & [*Distributed Datasets in Unison*](https://www.unison-lang.org/articles/distributed-datasets/)
 - **Strictness & Formal Verification** — [How SQLite Is Tested](https://sqlite.org/testing.html) · [TigerBeetle's *TigerStyle*](https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md) · [Lean 4](https://lean-lang.org/) (formal verification entering real languages)
 - **Collapsing Abstraction Layers** — [Bun 1.5](https://bun.sh/blog/bun-v1.5) (compiling JS ahead-of-time as an early sign of stack collapse)
