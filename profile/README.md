@@ -24,8 +24,8 @@ I'm not pretending to have all of this figured out, I'm just done accepting the 
 
 ### Projects
 
-- **[Ignite UI](https://github.com/stonebreak-labs/ignite-ui)** *(experimental · [ignite-ui.dev](https://ignite-ui.dev))* — Pure C11 GPU UI framework targeting native desktops and WebAssembly.
-- **[stonebreak.dev](https://github.com/stonebreak-labs/stonebreak.dev)** *([live](https://stonebreak.dev))* — Our homepage, built in pure C11 on Ignite UI with a real-time 3D SDF raymarcher.
+- **[Igni](https://github.com/stonebreak-labs/igni)** *(experimental · [igni.stonebreak.dev](https://igni.stonebreak.dev))* — Pure C11 GPU UI framework targeting native desktops and WebAssembly.
+- **[stonebreak.dev](https://github.com/stonebreak-labs/stonebreak.dev)** *([live](https://stonebreak.dev))* — Our homepage, built in pure C11 on Igni with a real-time 3D SDF raymarcher.
 - **Ogreland** *(private / incubating)* — Pure-Vulkan, atomic DRM/KMS Linux Wayland compositor and desktop tools.
 
 ### Stuff that inspired this
