@@ -5,7 +5,7 @@
 <h1 align="center">Stonebreak Labs</h1>
 
 <p align="center">
-  <code>stonebreak.dev</code> &nbsp;·&nbsp; <a href="mailto:hello@stonebreak.dev">hello@stonebreak.dev</a> &nbsp;·&nbsp; <a href="mailto:security@stonebreak.dev">security@stonebreak.dev</a>
+  <a href="https://stonebreak.dev">stonebreak.dev</a> &nbsp;·&nbsp; <a href="mailto:hello@stonebreak.dev">hello@stonebreak.dev</a> &nbsp;·&nbsp; <a href="mailto:security@stonebreak.dev">security@stonebreak.dev</a>
 </p>
 
 <br/>
@@ -24,8 +24,9 @@ I'm not pretending to have all of this figured out, I'm just done accepting the 
 
 ### Projects
 
-- **[Ignite UI](https://github.com/stonebreak-labs/ignite-ui)** (`v0.1.0` · [ignite-ui.dev](https://ignite-ui.dev)) — Pure C11 GPU UI framework targeting native desktops and WebAssembly.
-- **Ogreland** *(private for now)* — Pure-Vulkan, atomic DRM/KMS Linux Wayland compositor and desktop tools.
+- **[Ignite UI](https://github.com/stonebreak-labs/ignite-ui)** *(experimental · [ignite-ui.dev](https://ignite-ui.dev))* — Pure C11 GPU UI framework targeting native desktops and WebAssembly.
+- **[stonebreak.dev](https://github.com/stonebreak-labs/stonebreak.dev)** *([live](https://stonebreak.dev))* — Our homepage, built in pure C11 on Ignite UI with a real-time 3D SDF raymarcher.
+- **Ogreland** *(private / incubating)* — Pure-Vulkan, atomic DRM/KMS Linux Wayland compositor and desktop tools.
 
 ### Stuff that inspired this
 
