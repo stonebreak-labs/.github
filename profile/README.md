@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/stonebreak-labs/.github/main/assets/stonebreak-labs-logo.png" alt="Stonebreak Labs" width="144" />
+  <img src="https://raw.githubusercontent.com/stonebreak-labs/.github/main/assets/stonebreak-labs-banner.png" alt="Stonebreak Labs" width="540" />
 </p>
 
 <h1 align="center">Stonebreak Labs</h1>
